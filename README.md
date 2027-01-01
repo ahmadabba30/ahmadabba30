@@ -8,7 +8,7 @@ I have 7+ years of experience designing digital products, mostly in investment a
 
 ## Tools I built
 
-<a href="https://github.com/ahmadabba30/zolal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zolal-dark.webp"><img src="assets/zolal-light.webp" width="100%" alt="Zolal: the same Persian screen after and before cleanup"></picture></a>
+<a href="https://github.com/ahmadabba30/zolal"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/zolal-dark.webp"><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/zolal-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/zolal-motion-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/zolal-motion-light.webp"><img src="assets/zolal-motion-light.webp" width="100%" alt="Zolal: a Persian screen before and after cleanup"></picture></a>
 
 <a href="https://github.com/ahmadabba30/product-design-vault"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vault-dark.webp"><img src="assets/vault-light.webp" width="49%" alt="product-design-vault: a feature start page in Obsidian"></picture></a> <a href="https://www.figma.com/community/plugin/1686388301016065592"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/version-history-dark.webp"><img src="assets/version-history-light.webp" width="49%" alt="Version History: the Figma plugin showing release status"></picture></a>
 
@@ -31,7 +31,33 @@ I have 7+ years of experience designing digital products, mostly in investment a
 - [Design system versioning: when to use Major, Minor and Patch](https://ahmadabbasi.com/design-system-versioning/)
 - [2 common misconceptions about design systems](https://medium.com/@abba30/2-common-misconceptions-about-design-systems-648b27a72030)
 
-## Contact
+## How I work
+
+<details>
+<summary><b>Four steps, from the problem to the result</b></summary>
+<br>
+
+1. **Understand the problem.** Research, data and the people who use it every day.
+2. **Decide in the open.** Options, trade-offs and one clear recommendation.
+3. **Ship with engineering.** Specs, components and review until it's live.
+4. **Measure.** Check what changed and adjust.
+
+</details>
+
+<details>
+<summary><b>What I can help with</b></summary>
+<br>
+
+| You need | What I did before |
+| :-- | :-- |
+| A design system teams keep using | [Mofid Design System](https://ahmadabbasi.com/work/mofid-design-system/): 8 products, 53% adoption |
+| A fintech product from scratch | [Se Sekkeh](https://ahmadabbasi.com/work/se-sekkeh/): apps, website and design system |
+| A simpler flow in a live product | [Afra Tether](https://ahmadabbasi.com/work/afra-tether/): user churn down 40% |
+| A Persian, right-to-left interface | [Zolal](https://github.com/ahmadabba30/zolal): 80 rules, 18 for Persian and RTL |
+
+</details>
+
+<a href="https://ahmadabbasi.com/contact/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.webp"><img src="assets/contact-light.webp" width="100%" alt="Working on a product? Let us talk. ahmadabbasi.com/contact"></picture></a>
 
 [info@ahmadabbasi.com](mailto:info@ahmadabbasi.com)
 
