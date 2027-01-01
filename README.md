@@ -1,14 +1,4 @@
-<a href="https://ahmadabbasi.com"><picture>
-<source media="(prefers-color-scheme: dark) and (max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/header-mobile-dark.png">
-<source media="(prefers-color-scheme: light) and (max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/header-mobile-light.png">
-<source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/header-dark.png">
-<source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/header-light.png">
-<source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/header-mobile-dark.webp">
-<source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/header-mobile-light.webp">
-<source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.webp">
-<source media="(prefers-color-scheme: light)" srcset="assets/header-light.webp">
-<img src="assets/header-light.webp" width="100%" alt="Ahmad Abbasi, Senior Product Designer. Clear products for complex problems.">
-</picture></a>
+<a href="https://ahmadabbasi.com"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/header-mobile-dark.png"><source media="(prefers-color-scheme: light) and (max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/header-mobile-light.png"><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/header-dark.png"><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/header-light.png"><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/header-mobile-dark.webp"><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/header-mobile-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/header-light.webp"><img src="assets/header-light.webp" width="100%" alt="Ahmad Abbasi, Senior Product Designer. Clear products for complex problems."></picture></a>
 
 I have 7+ years of experience designing digital products, mostly in investment and banking. I design for Persian, right-to-left interfaces, build the design systems teams keep using, and make small tools for the parts of design work that keep going wrong.
 
